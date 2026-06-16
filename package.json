@@ -1,0 +1,19 @@
+{
+  "name": "medicion-latencia-mongodb",
+  "version": "1.0.0",
+  "description": "Medicion y comparacion de latencia entre dos modelos de datos en MongoDB para un Sistema de Gestion de Eventos y Boletos",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "seed:a": "node src/seed/seed_a.js",
+    "seed:b": "node src/seed/seed_b.js",
+    "medir": "node src/medicion/medir.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  }
+}
